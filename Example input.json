@@ -1,0 +1,66 @@
+{
+  "legs": [
+    {
+      "id": "L1",
+      "origin": "A",
+      "destination": "B",
+      "depart": 0,
+      "arrive": 20
+    },
+    {
+      "id": "L2",
+      "origin": "B",
+      "destination": "C",
+      "depart": 35,
+      "arrive": 55
+    },
+    {
+      "id": "L3",
+      "origin": "C",
+      "destination": "D",
+      "depart": 70,
+      "arrive": 90
+    },
+    {
+      "id": "L4",
+      "origin": "X",
+      "destination": "Y",
+      "depart": 8,
+      "arrive": 30
+    },
+    {
+      "id": "L5",
+      "origin": "Y",
+      "destination": "Z",
+      "depart": 45,
+      "arrive": 65
+    }
+  ],
+  "proposals": {
+    "P1": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "P2": [
+      "L1",
+      "L2"
+    ],
+    "P3": [
+      "L2",
+      "L3"
+    ],
+    "P4": [
+      "L4",
+      "L5"
+    ]
+  },
+  "updates": [
+    {
+      "name": "delay-L3",
+      "leg": "L3",
+      "depart": 70,
+      "arrive": 95
+    }
+  ]
+}
